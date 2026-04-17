@@ -1,0 +1,12 @@
+{
+  "name": "textboss-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.37.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.6.0",
+    "openai": "^4.24.0",
+    "stripe": "^14.21.0",
+    "twilio": "^5.0.0"
+  }
+}
