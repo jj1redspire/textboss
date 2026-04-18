@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | TextBoss</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0A1628;
+      color: #fff;
+      min-height: 100vh;
+    }
+    .nav {
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .logo { font-size: 20px; font-weight: 800; color: #fff; letter-spacing: -0.5px; }
+    .logo span { color: #1E90FF; }
+    .back { font-size: 14px; color: rgba(255,255,255,.5); text-decoration: none; }
+    .back:hover { color: #1E90FF; }
+    .content {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 60px 40px 100px;
+    }
+    h1 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+    .updated { font-size: 13px; color: rgba(255,255,255,.4); margin-bottom: 48px; }
+    h2 { font-size: 1.1rem; font-weight: 700; color: #1E90FF; margin: 36px 0 10px; }
+    p, li { font-size: 15px; line-height: 1.75; color: rgba(255,255,255,.75); }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li { margin-bottom: 6px; }
+    a { color: #1E90FF; }
+    .footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.08); font-size: 13px; color: rgba(255,255,255,.3); }
+    .footer a { color: rgba(255,255,255,.4); margin: 0 12px; text-decoration: none; }
+    .footer a:hover { color: #1E90FF; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="logo">Text<span>Boss</span></div>
+    <a href="/" class="back">← Back to TextBoss</a>
+  </nav>
+
+  <div class="content">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: April 17, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>Ashward Group LLC ("we," "us," or "our") operates TextBoss. This Privacy Policy explains how we collect, process, and protect information when you use our voicemail transcription service.</p>
+
+    <h2>2. Information We Collect</h2>
+    <ul>
+      <li><strong>Account Information:</strong> Your name, email address, and business phone number, collected when you subscribe.</li>
+      <li><strong>Voicemail Audio:</strong> Audio recordings of voicemails left on your TextBoss number, retained temporarily for transcription processing.</li>
+      <li><strong>Transcription Data:</strong> AI-generated text transcriptions and summaries of voicemails, stored in your account.</li>
+      <li><strong>Caller Information:</strong> Phone numbers of callers who leave voicemails, as provided by your carrier.</li>
+      <li><strong>Payment Information:</strong> Processed by Stripe. We do not store payment card data.</li>
+    </ul>
+
+    <h2>3. How We Use Your Information</h2>
+    <ul>
+      <li>To transcribe voicemails and deliver summaries via SMS and daily email digest</li>
+      <li>To maintain your voicemail history in your account dashboard</li>
+      <li>To process your subscription and send billing-related communications</li>
+      <li>To provide customer support</li>
+    </ul>
+    <p style="margin-top:12px">We do not use voicemail content for advertising or sell your data to third parties.</p>
+
+    <h2>4. Third-Party Processors</h2>
+    <ul>
+      <li><strong>Twilio:</strong> Provides phone number infrastructure and voicemail delivery. Receives and processes your business calls.</li>
+      <li><strong>OpenAI (Whisper):</strong> Performs audio-to-text transcription of voicemails.</li>
+      <li><strong>Anthropic (Claude):</strong> Generates AI summaries and analysis of transcribed content.</li>
+      <li><strong>Stripe:</strong> Processes subscription payments.</li>
+      <li><strong>Resend:</strong> Delivers daily digest emails. Receives your email address only.</li>
+      <li><strong>Supabase:</strong> Stores your account data, transcriptions, and voicemail records with Row Level Security.</li>
+    </ul>
+
+    <h2>5. Voicemail Content and Caller Privacy</h2>
+    <p>Voicemail audio is processed by our AI pipeline and then stored as text in your account. Raw audio files are not retained beyond the transcription process. You are responsible for informing callers about voicemail transcription where required by law in your jurisdiction.</p>
+
+    <h2>6. Data Retention</h2>
+    <p>Transcriptions and call records are retained for 12 months after your last active subscription period, then deleted. You may request earlier deletion by contacting us.</p>
+
+    <h2>7. Your Rights</h2>
+    <p>You may request access to, correction of, or deletion of your data by contacting <a href="mailto:joel@ashwardgroup.com">joel@ashwardgroup.com</a>. We will respond within 30 days.</p>
+
+    <h2>8. Security</h2>
+    <p>All data is stored using industry-standard encryption. Our Supabase database enforces Row Level Security so your transcriptions are accessible only to you. All API communications use HTTPS.</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>TextBoss is a business tool not intended for use by individuals under 18. We do not knowingly collect personal information from minors.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Active subscribers will be notified of material changes via email. Continued use after changes are posted constitutes acceptance.</p>
+
+    <h2>11. Contact</h2>
+    <p>For privacy questions or data requests: <a href="mailto:joel@ashwardgroup.com">joel@ashwardgroup.com</a></p>
+    <p style="margin-top:8px">Ashward Group LLC — Oregon, United States</p>
+
+    <div class="footer">
+      <span>© 2026 Ashward Group LLC</span>
+      <a href="/terms.html">Terms</a>
+      <a href="/privacy.html">Privacy</a>
+    </div>
+  </div>
+</body>
+</html>
